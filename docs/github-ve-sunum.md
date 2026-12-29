@@ -7,7 +7,7 @@ G38 bireysel projesinin görevlerini [GitHub Projects panosunda](https://github.
 | Görev başlığı | Önerilen dal | Hedef | Kabul ölçütü |
 |---|---|---|---|
 | [Okul veritabanındaki talebi yeniden açılışta doğrula](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/1) | `test/okulda-kalici-kayit` | 12. hafta | Talep, tutar, durum ve teslim tarihi yeniden açıldığında korunur. |
-| [Pano ve doğrulama sonuçlarını belgele](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/2) | `docs/teslim-hazirligi` | 13. hafta | README üzerinden panoya erişilir. Okul ve yerel test sonuçları belgelenir. |
+| [Pano ve doğrulama sonuçlarını belgele](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/2) | `docs/teslim-hazirligi` | 13. hafta | README üzerinden panoya erişilir. Okul ve yerel test sonuçları belgelenir. [PR #5](https://github.com/Eminsrtl/BaskiTalepTakibi/pull/5) |
 | [Canlı sunumu prova et](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/3) | `docs/sunum-provasi` | 13. hafta | İki tarife, sıfır kopya ve ikinci teslim senaryoları gösterilir. |
 | [Çalışan sürümü etiketle](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/4) | `docs/teslim-surumu` | 13. hafta | Çalışan sürümün etiketi ve commit kimliği, ilgili issue ve PR bağlantılarıyla kaydedilir. |
 
