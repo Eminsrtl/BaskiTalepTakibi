@@ -9,7 +9,9 @@ Baskı birimi çalışanı, ayrı bir tarife ekranından sayfa başı fiyatları
 - Yeni talep **Hazırlanıyor** durumunda açılır. Durum önce **Hazır**, sonra **Teslim Edildi** olur. Teslim yalnızca bir kez yapılabilir. Teslim tarihi yalnızca teslim edilmiş taleplerde bulunur ve bu taleplerde zorunludur.
 - **Yalnızca bekleyenler** seçildiğinde hazırlanmakta olan ve hazır kayıtlar görünür.
 
-## Doğrulanan senaryolar
+## Yerel WinForms ve model kontrolleri
+
+Çözüm .NET 10 SDK ile 0 hata ve 0 uyarıyla derlendi. Bellekte çalışan WinForms akışında 56, giriş doğrulama ve model kurallarında 34 kontrol geçti.
 
 | Deneme | Gözlenen sonuç |
 |---|---|
@@ -19,7 +21,7 @@ Baskı birimi çalışanı, ayrı bir tarife ekranından sayfa başı fiyatları
 | Sayfa veya kopya alanına boş, harfli, kesirli, negatif ya da sınırı aşan bir değer girme | İlgili alan için uyarı gelir, toplam önizlemesi temizlenir ve yeni satır oluşmaz. Geçerli bir sayı girildiğinde toplam yeniden hesaplanır. |
 | Tarife ekranına sıfır veya negatif fiyat girme | Uyarı gelir ve iki tarife de önceki değerlerini korur. |
 | Siyah-beyaz fiyatını 2,00 TL'ye çıkarıp aynı talebi yeniden kaydetme | Eski kayıt **36,00 TL** kalır. Yeni kayıt **48,00 TL** olur. |
-| Başlangıçta aynı siyah-beyaz tarifeden iki ayrı talep oluşturma | İki talep bir tarife nesnesini paylaşır. Her talep kendi kimliğini, adetlerini ve tutarını taşır. |
+| Başlangıçta aynı siyah-beyaz tarifeden iki ayrı talep oluşturma | Bellek deposunda iki talep bir tarife nesnesini paylaşır. Her talep kendi kimliğini, adetlerini ve tutarını taşır. |
 | Hazırlanmakta olan talebi teslim etmeye çalışma | Uyarı gelir. Durum ve teslim tarihi değişmez. |
 | Hazır talebi iki kez teslim etmeye çalışma | İlk teslim gerçekleşir. İkinci deneme reddedilir ve ilk teslim tarihi korunur. |
 | Bekleyenler filtresini açma | Hazırlanan ve hazır kayıtlar görünür. Teslim edilen kayıtlar listeden çıkar. |
@@ -44,7 +46,7 @@ WinForms üzerinden okulun MySQL sunucusuna bağlanıp bir talep kaydettik. MySQ
 |---|---|---:|---:|---:|---:|---|---|
 | 1 | Siyah-beyaz | 12 | 114 | 1,50 TL | 2.052,00 TL | Teslim edildi | 28.12.2026 |
 
-Okul ortamında kalan kontrol, uygulamayı kapatıp tekrar bağlandıktan sonra bu talebin tutarını, durumunu ve teslim tarihini WinForms listesinde doğrulamaktır.
+Okul ortamında kalan kontrol, uygulamayı kapatıp tekrar bağlandıktan sonra bu talebin tutarını, durumunu ve teslim tarihini WinForms listesinde doğrulamaktır. [Yeniden açılış testi](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/1)
 
 ## Bilinen sınırlamalar
 
