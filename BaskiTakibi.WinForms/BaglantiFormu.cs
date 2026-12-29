@@ -6,8 +6,8 @@ namespace BaskiTakibi.WinForms;
 
 internal sealed class BaglantiFormu : Form
 {
-    private readonly TextBox _sunucu = new() { Text = "172.21.54.250" };
-    private readonly TextBox _port = new() { Text = "30306" };
+    private readonly TextBox _sunucu = new();
+    private readonly TextBox _port = new();
     private readonly TextBox _kullanici = new();
     private readonly TextBox _veritabani = new();
     private readonly TextBox _parola = new() { UseSystemPasswordChar = true };
@@ -52,7 +52,7 @@ internal sealed class BaglantiFormu : Form
         alanlar.SetColumnSpan(dugmeler, 2);
         Controls.Add(alanlar);
         AcceptButton = baglan;
-        ActiveControl = _kullanici;
+        ActiveControl = _sunucu;
     }
 
     private static void AlanEkle(TableLayoutPanel panel, int satir, string baslik, TextBox kutu)
@@ -93,7 +93,7 @@ internal sealed class BaglantiFormu : Form
                 }
                 depo.KurulumuYap();
             }
-            AnaFormuHazirla(depo, $"MySQL | {veritabani}");
+            AnaFormuHazirla(depo, "MySQL");
         }
         catch (DbException)
         {

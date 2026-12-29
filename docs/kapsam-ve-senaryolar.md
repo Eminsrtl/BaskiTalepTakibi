@@ -36,7 +36,7 @@ Bu denemeler ayrı bir yerel MySQL 8.0.46 veritabanında yapıldı.
 | Betikleri boş bir veritabanında çalıştırma | Tarife ve talep tabloları, aralarındaki ilişki ve iki başlangıç tarifesi oluşur. |
 | Tarife değiştirip talep kaydetme ve uygulamayı yeniden başlatma | Tarife, talep, uygulanan birim fiyat, durum ve varsa teslim tarihi korunur. |
 | SQL'e bağlı sürümde ikinci teslimi deneme | Aynı talep yeniden teslim edilemez ve kayıtlı teslim tarihi korunur. |
-| Giriş ekranından mevcut veritabanına bağlanma | Talep listesi açılır, veritabanı adı başlıkta görünür ve parola alanı temizlenir. |
+| Giriş ekranından mevcut veritabanına bağlanma | Talep listesi açılır, başlıkta MySQL bağlantısı belirtilir ve parola alanı temizlenir. |
 
 ## Okul sunucusunda doğrulanan kayıt
 

@@ -5,7 +5,7 @@ Nesne Yönelimli Programlama dönem projesi. Baskı birimi çalışanı, siyah-b
 | Proje | Bilgi |
 |---|---|
 | Grup | G38 |
-| Öğrenci | Muhammet Emin Sırtlı |
+| Proje türü | Bireysel |
 | Görev panosu | [G38 GitHub Projects](https://github.com/users/Eminsrtl/projects/1) |
 | Teknolojiler | C#, .NET 10, Windows Forms, MySQL 8.0.46, MySqlConnector 2.6.1 ve Visual Studio Community 2026 |
 
@@ -14,11 +14,11 @@ Nesne Yönelimli Programlama dönem projesi. Baskı birimi çalışanı, siyah-b
 1. Windows'ta Visual Studio'nun **.NET masaüstü geliştirme** bileşeni ve .NET 10 SDK kurulu olmalıdır.
 2. [BaskiTalepTakibi.sln](BaskiTalepTakibi.sln) çözümünü açın.
 3. Gerekirse `BaskiTakibi.WinForms` projesini başlangıç projesi olarak seçin ve **F5**'e basın.
-4. Okul ağına bağlanın. Kampüs dışındaysanız okul VPN'ini açın. Giriş ekranında okul sunucusu `172.21.54.250` ve MySQL portu `30306` hazır gelir.
-5. Kullanıcı adı olarak öğrenci numaranızı yazın. Otomatik doldurulan `db_<öğrenci numarası>` alanını kontrol edin. MySQL parolanızı girip **Bağlan** düğmesine basın.
+4. Okul ağına bağlanın. Kampüs dışındaysanız okul VPN'ini açın. **Sunucu** ve **Port** alanlarına okulun bağlantı rehberindeki MySQL bilgilerini girin.
+5. Size verilen kullanıcı adını yazın. Otomatik doldurulan veritabanı adını kontrol edin. MySQL parolanızı girip **Bağlan** düğmesine basın.
 6. İlk kurulum sorusu çıkarsa kendi veritabanınızın adını kontrol edip **Evet** seçeneğini seçin. Uygulama eksik tabloları ve başlangıç tarifelerini oluşturur.
 
-Örneğin kullanıcı adı `123456789` ise veritabanı alanına `db_123456789` yazılır. Kendi okul hesabınızın bilgilerini kullanın.
+Örnek ayar için kullanıcı adı `ornek` ise veritabanı alanına `db_ornek` yazılır. Veritabanı adınız farklıysa alanı düzenleyin.
 
 **Bellekte dene** seçeneğinde fiyatlar ve talepler uygulama kapanınca silinir. MySQL oturumunda kayıtlar kalıcıdır. **Yenile** düğmesi güncel tarifeleri ve talepleri okur.
 
@@ -37,6 +37,7 @@ Uygulamanın kullandığı [tablo betiği](database/01-sema.sql) ve [başlangı�
 
 phpMyAdmin'de okunaklı bir liste için [talep özeti](database/03-talep-ozeti.sql) dosyasını kendi veritabanınıza bir kez içe aktarın. Bu adım `CREATE VIEW` yetkisi gerektirir. Ardından `BaskiTalepOzeti` görünümünü açın. Fiyatlar iki ondalık basamakla gösterilir. Hesaplamada talebin kayıtlı birim fiyatı kullanılır.
 
+- [G38 proje raporu (PDF)](docs/Proje_Raporu.pdf)
 - [Kapsam ve test senaryoları](docs/kapsam-ve-senaryolar.md)
 - [Sınıf ve veri modeli şemaları](docs/tasarim.md)
 - [UML sınıf diyagramı](docs/BaskiTalepTakibi-UML.pdf)
