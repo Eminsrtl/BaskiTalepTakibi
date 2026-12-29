@@ -2,21 +2,22 @@
 
 ## GitHub görevleri
 
-Bu tablo, GitHub'da açılacak görev başlıklarını ve kabul ölçütlerini içerir. Sorumlu proje sahibi G38 öğrencisidir.
+G38 bireysel projesinin görevlerini [GitHub Projects panosunda](https://github.com/users/Eminsrtl/projects/1) Eminsrtl hesabı takip eder.
 
 | Görev başlığı | Önerilen dal | Hedef | Kabul ölçütü |
 |---|---|---|---|
-| SQL şemasını hedef veritabanında doğrula | `feature/sql-sema` | 12. hafta | Boş veritabanında iki tablo ve başlangıç tarifeleri kurulur. |
-| Veritabanı bağlantısını tamamla | `feature/sql-baglanti` | 12. hafta | Bölüm sunucusuna bağlanan uygulama tarifeleri ve talepleri okuyup kaydedebilir. |
-| Kalıcı kayıt ve teslim senaryolarını doğrula | `test/sql-senaryolari` | 12. hafta | Kayıtlar yeniden başlatma sonrası görünür ve ikinci teslim reddedilir. Sonuçlar belgelere işlenir. |
-| Kurulum belgesini ve sunumu güncelle | `docs/teslim-hazirligi` | 13. hafta | README ve şemalar çalışan bağlantıyı yansıtır. Sunumdaki senaryolar uçtan uca çalıştırılır. |
-| Teslim sürümünü etiketle | `docs/teslim-surumu` | 13. hafta | Çalışan sürümün etiketi ve commit kimliği, ilgili issue ve PR bağlantılarıyla kaydedilir. |
+| [Okul veritabanındaki talebi yeniden açılışta doğrula](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/1) | `test/okulda-kalici-kayit` | 12. hafta | Talep, tutar, durum ve teslim tarihi yeniden açıldığında korunur. |
+| [Pano ve doğrulama sonuçlarını belgele](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/2) | `docs/teslim-hazirligi` | 13. hafta | README üzerinden panoya erişilir. Okul ve yerel test sonuçları belgelenir. |
+| [Canlı sunumu prova et](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/3) | `docs/sunum-provasi` | 13. hafta | İki tarife, sıfır kopya ve ikinci teslim senaryoları gösterilir. |
+| [Çalışan sürümü etiketle](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/4) | `docs/teslim-surumu` | 13. hafta | Çalışan sürümün etiketi ve commit kimliği, ilgili issue ve PR bağlantılarıyla kaydedilir. |
 
 Her iş için issue açılır ve panoda **Yapılacak → Devam ediyor → Kontrolde → Tamamlandı** akışı izlenir. Dal güncel `main` üzerinden açılır. Pull request açıklamasına ilgili issue, yapılan değişiklik ve denenen senaryo yazılır. Bireysel projede yapılan kontrol PR'da belirtilir.
 
-Özel depo kullanıldığında öğretim elemanının GitHub hesabına hem depoya hem de Projects panosuna erişim verilir. Depo ve pano bağlantıları teslim sırasında paylaşılır.
+Teslimde G38 kodu, [depo](https://github.com/Eminsrtl/BaskiTalepTakibi) ve [pano](https://github.com/users/Eminsrtl/projects/1) bağlantıları paylaşılır. Öğretim elemanının hesabına iki bağlantı için de erişim verilmelidir.
 
 ## Canlı sunum sırası
+
+Prova öncesinde güncel tarifeleri kontrol et. Aşağıdaki örnekte siyah-beyaz birim fiyatı 1,50 TL ve renkli birim fiyatı 3,00 TL. Okulda daha önce girilmiş talepler varsa yeni eklenen satırları sayfa ve kopya bilgileriyle ayırt et.
 
 1. **Ücreti göster.** Başlangıç tarifeleriyle 12 sayfa ve 2 kopya gir. Siyah-beyaz için **36,00 TL**, renkli için **72,00 TL** çıktığını göster ve iki talebi kaydet. İki tarifede de aynı `TutarHesapla()` çağrısının kullanıldığını açıkla.
 2. **Hatalı girdiyi dene.** Kopya sayısını sıfır yapıp kaydetmeyi dene. Uyarıyı ve satır sayısının değişmediğini göster. Kopya sayısını tekrar 2 yap.
