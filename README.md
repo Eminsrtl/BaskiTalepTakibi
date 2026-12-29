@@ -6,6 +6,7 @@ Nesne Yönelimli Programlama dönem projesi. Baskı birimi çalışanı, siyah-b
 |---|---|
 | Grup | G38 |
 | Proje türü | Bireysel |
+| Görev panosu | [G38 GitHub Projects](https://github.com/users/Eminsrtl/projects/1) |
 | Teknolojiler | C#, .NET 10, Windows Forms, MySQL 8.0.46, MySqlConnector 2.6.1 ve Visual Studio Community 2026 |
 
 ## Çalıştırma
@@ -16,6 +17,8 @@ Nesne Yönelimli Programlama dönem projesi. Baskı birimi çalışanı, siyah-b
 4. Okul ağına bağlanın. Kampüs dışındaysanız okul VPN'ini açın. **Sunucu** ve **Port** alanlarına okulun bağlantı rehberindeki MySQL bilgilerini girin.
 5. Size verilen kullanıcı adını yazın. Otomatik doldurulan veritabanı adını kontrol edin. MySQL parolanızı girip **Bağlan** düğmesine basın.
 6. İlk kurulum sorusu çıkarsa kendi veritabanınızın adını kontrol edip **Evet** seçeneğini seçin. Uygulama eksik tabloları ve başlangıç tarifelerini oluşturur.
+
+Örnek ayar için kullanıcı adı `ornek` ise veritabanı alanına `db_ornek` yazılır. Veritabanı adınız farklıysa alanı düzenleyin.
 
 **Bellekte dene** seçeneğinde fiyatlar ve talepler uygulama kapanınca silinir. MySQL oturumunda kayıtlar kalıcıdır. **Yenile** düğmesi güncel tarifeleri ve talepleri okur.
 
@@ -37,4 +40,4 @@ phpMyAdmin'de okunaklı bir liste için [talep özeti](database/03-talep-ozeti.s
 - [Kapsam ve test senaryoları](docs/kapsam-ve-senaryolar.md)
 - [Sınıf ve veri modeli şemaları](docs/tasarim.md)
 - [UML sınıf diyagramı](docs/BaskiTalepTakibi-UML.pdf)
-- [GitHub görev planı ve sunum provası](docs/github-ve-sunum.md)
+- [GitHub görevleri ve sunum provası](docs/github-ve-sunum.md)
