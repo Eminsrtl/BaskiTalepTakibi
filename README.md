@@ -38,6 +38,7 @@ Uygulamanın kullandığı [tablo betiği](database/01-sema.sql) ve [başlangı�
 phpMyAdmin'de okunaklı bir liste için [talep özeti](database/03-talep-ozeti.sql) dosyasını kendi veritabanınıza bir kez içe aktarın. Bu adım `CREATE VIEW` yetkisi gerektirir. Ardından `BaskiTalepOzeti` görünümünü açın. Fiyatlar iki ondalık basamakla gösterilir. Hesaplamada talebin kayıtlı birim fiyatı kullanılır.
 
 - [G38 proje raporu (PDF)](docs/Proje_Raporu.pdf)
+- [Uygulama tanıtım videosu (MP4, 1 dakika 12 saniye)](docs/Proje_Tanitim.mp4)
 - [Kapsam ve test senaryoları](docs/kapsam-ve-senaryolar.md)
 - [Sınıf ve veri modeli şemaları](docs/tasarim.md)
 - [UML sınıf diyagramı](docs/BaskiTalepTakibi-UML.pdf)
