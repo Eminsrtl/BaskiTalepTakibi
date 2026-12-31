@@ -38,15 +38,16 @@ Bu denemeler ayrı bir yerel MySQL 8.0.46 veritabanında yapıldı.
 | SQL'e bağlı sürümde ikinci teslimi deneme | Aynı talep yeniden teslim edilemez ve kayıtlı teslim tarihi korunur. |
 | Giriş ekranından mevcut veritabanına bağlanma | Talep listesi açılır, başlıkta MySQL bağlantısı belirtilir ve parola alanı temizlenir. |
 
-## Okul sunucusunda doğrulanan kayıt
+## Okul sunucusunda yeniden açılış testi
 
-WinForms üzerinden okulun MySQL sunucusuna bağlanıp bir talep kaydettik. MySQL Workbench üzerinden `BaskiTalebi` tablosunda ve `BaskiTalepOzeti` görünümünde aynı kaydı okuduk.
+İlk talebi MySQL Workbench'te `BaskiTalebi` tablosunda ve `BaskiTalepOzeti` görünümünde kontrol ettik. İkinci talebi tanıtım videosunda kaydedip teslim ettik. WinForms uygulamasını ayrı bir pencerede yeniden başlatıp okulun MySQL sunucusuna tekrar bağlandık. İki oturumdaki kayıtlar eşleşti.
 
-| Talep No | Baskı | Sayfa | Kopya | Birim fiyat | Toplam | Durum | Teslim tarihi |
+| Örnek | Baskı | Sayfa | Kopya | Birim fiyat | Toplam | Durum | Teslim tarihi (yerel saat) |
 |---|---|---:|---:|---:|---:|---|---|
-| 1 | Siyah-beyaz | 12 | 114 | 1,50 TL | 2.052,00 TL | Teslim edildi | 28.12.2026 |
+| İlk talep | Siyah-beyaz | 12 | 114 | 1,50 TL | 2.052,00 TL | Teslim edildi | 28.12.2026 16:19 |
+| Video | Siyah-beyaz | 19 | 2 | 1,50 TL | 57,00 TL | Teslim edildi | 31.12.2026 15:50 |
 
-Okul ortamında kalan kontrol, uygulamayı kapatıp tekrar bağlandıktan sonra bu talebin tutarını, durumunu ve teslim tarihini WinForms listesinde doğrulamaktır. [Yeniden açılış testi](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/1)
+**Yalnızca bekleyenler** seçildiğinde 17 satırdan yalnızca hazır durumdaki 78,00 TL tutarlı talep göründü. Filtre kaldırıldığında 17 satır geri geldi. İki örneğin tutarı, durumu ve teslim saati korundu. [Yeniden açılış testi](https://github.com/Eminsrtl/BaskiTalepTakibi/issues/1)
 
 ## Bilinen sınırlamalar
 
